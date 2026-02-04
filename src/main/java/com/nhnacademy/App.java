@@ -47,8 +47,8 @@ public class App
         // TODO #1 메인 스레드에서 3초 후 threadA에 인터럽트를 발생시킵니다.
         try { Thread.sleep(3000);
         } catch (InterruptedException e) {
-            Thread.currentThread().interrupt()
-            ;        }
+            Thread.currentThread().interrupt();
+        }
 
         threadA.interrupt();
 
